@@ -1,0 +1,71 @@
+.card {
+  width: 400px;
+  padding: 28px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.form {
+  display: flex;
+  gap: 5px;
+}
+
+.inputGroup {
+  margin-bottom: 1.5rem;
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+
+.inputGroup label {
+  display: flex;
+  margin-bottom: 0.5rem;
+  color: #666;
+  font-size: 1.1rem;
+  font-weight: 600;
+  justify-content: center;
+}
+
+.inputGroup input {
+  padding: 0.5rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #1a1a1a;
+  background-color: #fff;
+  border: 1px solid #d1d5db;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  box-sizing: border-box;
+  font-weight: normal;
+}
+
+.submitBtn {
+  padding: 8px 12px;
+  border-radius: 16px;
+  border: none;
+  background: linear-gradient(135deg, #ff4500, #ff8700);
+  color: white;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.inputGroup input:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 0 3px rgba(74, 144, 256, 0.2);
+}
+
+@media (max-width: 675px) {
+  .card {
+    width: 300px;
+  }
+  .inputGroup {
+    display: flex;
+    flex-direction: column !important;
+  }
+  .inputGroup input {
+    padding: 0.3rem;
+  }
+}

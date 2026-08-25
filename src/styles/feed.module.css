@@ -1,0 +1,77 @@
+.container {
+  max-width: 640px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.header h1 {
+  font-size: 1.5rem;
+}
+
+.createBtn {
+  background-color: #ff4500;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.createBtn:hover {
+  background-color: #e03d00;
+}
+
+.errorText {
+  color: #d93025;
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.emptyState {
+  text-align: center;
+  color: #888;
+  margin-top: 3rem;
+}
+
+.postCard {
+  background-color: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 8px;
+  margin-bottom: 4px;
+  margin-top: 4px;
+}
+
+.postCard h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.postCard p {
+  color: #333;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 0.75rem;
+}
+.postMeta {
+  display: flex;
+  gap: 5px;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  color: #888;
+}
+
+@media (max-width: 500px) {
+  .postMeta {
+    display: flex;
+    flex-direction: column;
+  }
+}

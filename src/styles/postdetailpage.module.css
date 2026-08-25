@@ -1,0 +1,27 @@
+.postCard {
+  background-color: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 8px;
+  margin-bottom: 4px;
+  margin-top: 4px;
+}
+
+.postCard h1 {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.postCard p {
+  color: #333;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 0.75rem;
+}
+
+.postMeta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  color: #888;
+}

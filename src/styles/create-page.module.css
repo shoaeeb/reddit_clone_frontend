@@ -1,0 +1,49 @@
+.container {
+  max-width: 640px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 1rem;
+}
+
+.errorText {
+  color: #d93025;
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.inputGroup {
+  margin-bottom: 1.5rem;
+}
+
+.inputGroup label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #666;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.inputGroup input,
+.inputGroup textarea {
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  font: size 1px;
+  line-height: 1.5;
+  color: #1a1a1a;
+  background-color: #fff;
+  border: 1px solid #d1d5db;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  box-sizing: border-box;
+  font-weight: normal;
+}
+
+.submitBtn {
+  padding: 8px 12px;
+  border-radius: 16px;
+  border: none;
+  background: linear-gradient(135deg, #ff4500, #ff8700);
+  color: white;
+  margin-left: auto;
+  margin-right: auto;
+}

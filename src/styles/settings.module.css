@@ -1,0 +1,10 @@
+.container {
+  height: 100vh;
+  overflow: hidden;
+  background: linear-gradient(135deg, #ff4500, #ff8700);
+  background-attachment: fixed;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
